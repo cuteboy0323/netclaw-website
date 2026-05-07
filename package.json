@@ -1,0 +1,22 @@
+{
+  "name": "netclaw-website",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "npm run copy-screenshots && astro dev",
+    "build": "npm run copy-screenshots && node scripts/generate-social-images.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "copy-screenshots": "mkdir -p public/screenshots/output && rsync -a --delete screenshots/output/ public/screenshots/output/"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.38.4",
+    "astro": "^6.2.0",
+    "mermaid": "^11.14.0",
+    "rehype-mermaid": "^3.0.0",
+    "sharp": "^0.34.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}

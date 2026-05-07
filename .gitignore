@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Astro build output
+dist/
+.astro/
+
+# Screenshot build artifacts (copied from screenshots/output/ at build time)
+public/screenshots/output/
+
+# Screenshot pipeline temp
+screenshots/.netclaw-screenshot-home/
+
+# Doc writing pipeline logs, queue, and scripts
+docs-logs/
+docs-queue.md
+scripts/write-docs.sh
+
+# OpenProse runtime state
+.prose/runs/
+.prose/agents/
+
+# Local Claude settings and skills
+.claude/
+
+# OS files
+.DS_Store

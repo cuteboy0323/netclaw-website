@@ -1,0 +1,184 @@
+{
+  "pages": {
+    "architecture/overview": {
+      "hash": "f96263caa71b181518462af7b361d5dccdae3a0c927b86bfb831d0b23f9d0181",
+      "imageUrl": "https://hcti.io/v1/image/642a8f9d5dea41e63b5f421fb2b5882f5b94c5078e67a0288814c5f557ecbb0f"
+    },
+    "architecture/security-model": {
+      "hash": "7ca4de2d6b51b521611ba7ea569f12c2e1ea95fdc793b333e521164665bccfb6",
+      "imageUrl": "https://hcti.io/v1/image/2975b23e373c5a8a0fb7748467fe2f45eac8d3ab1c3cf8f3e0452290beb4d377"
+    },
+    "channels/discord": {
+      "hash": "83d36ab6d220b3e1b39c37a835bc1ea71b8548200551a988a35478d71ce08b34",
+      "imageUrl": "https://hcti.io/v1/image/d298d9931df5fcad3f372e192bbaaca4a4c756ad8dc527b3b13f833659922f33"
+    },
+    "channels/slack": {
+      "hash": "016dd8530d421222d04d3c6b0d50801eee22422ea5035ac795b4142b4ee39fd8",
+      "imageUrl": "https://hcti.io/v1/image/7601720b39cc350dbea9e7094c2c34cd2987e4458e9b936e1e80ed411219e068"
+    },
+    "channels/troubleshooting": {
+      "hash": "2e5468fc9ab87f125925bd35646d11dbd18d9783b4be6d80dbd3f2d01e83a2f5",
+      "imageUrl": "https://hcti.io/v1/image/80f49c6b5438a44a15ae35b6e6c38fb47c2a828b8f2cc11cb05fcfbeb55cc9aa"
+    },
+    "cli/chat": {
+      "hash": "1724a94909577bfa69ffeab9aba7b64ab3675c9242cbe06a583001e979b9dd13",
+      "imageUrl": "https://hcti.io/v1/image/b9a79fed01f639645f2dd8bbfa085eec06b6b09292d1d58e4c7f92bbdfc9dd83"
+    },
+    "cli/doctor": {
+      "hash": "af20c8774274150b91e240d7ec07c6b4fa0a0a167eae05b46f259cad6ab0343f",
+      "imageUrl": "https://hcti.io/v1/image/7a98355b1c4fffeb154e5d6e628a478a187e330783077350176a1d43651c7d72"
+    },
+    "cli/init": {
+      "hash": "3e3ab9b8a5fe0e0414918f2351c3aa9c000db9faaf481d0f79b7065aaf53bbcc",
+      "imageUrl": "https://hcti.io/v1/image/4cb7d919bf544b4ce895b664dd8bf1a04991e2a883f8c4cc755daf325ae77837"
+    },
+    "cli/mcp-tools": {
+      "hash": "ac3a2a3cbc67ac7faa8eb29123b085f739130df4344285d0fd9a2f18c991bf85",
+      "imageUrl": "https://hcti.io/v1/image/7c66bc54d3eeef289c469ff893c3adab03e1f404da7c8e978860e53b58d14ce8"
+    },
+    "cli/model": {
+      "hash": "47e905b018b343e10d4de56e29b86cc0aec46cab010559611248debe7d3010a6",
+      "imageUrl": "https://hcti.io/v1/image/263e4ae8bab9694625219793f15b36d01d5288e5ed47dd3d9c1e8e0769884b96"
+    },
+    "cli/overview": {
+      "hash": "4b1bd4262f8882b638b70dcaf0f9c7da6a017eb5d39004b4403032a981654aa8",
+      "imageUrl": "https://hcti.io/v1/image/2a95bbcfb1a086dbfd11c942ea17ee953cb144ecca24c96536ecf0a5efbcd546"
+    },
+    "cli/provider": {
+      "hash": "7443d916a8acccaada2c295841e267692ead5f2d23d7b7e663b0b08a03114acf",
+      "imageUrl": "https://hcti.io/v1/image/02401eaf0e74ee5b733f69866c5c45b310ed7c46906de6df17e6d84b8c4285b1"
+    },
+    "cli/reminder": {
+      "hash": "55e8d09c3e915f63c082d66dcdde979990ba1ce82f281cec4fd62f450e61b3d6",
+      "imageUrl": "https://hcti.io/v1/image/8dc81be1bd4fa04d337e477b3e9ebd0c4921efefdff74e984ba1534ca1f9398e"
+    },
+    "cli/secrets": {
+      "hash": "ae196bdeebb618aa1bf3286c64d012238ebec533db263da90fe31686dfa62b9b",
+      "imageUrl": "https://hcti.io/v1/image/20e6965627710707c812394ed200d896d52831ebc1980da66a8482f3c541c323"
+    },
+    "cli/sessions": {
+      "hash": "eefe844a79015cb5b729cd4c6a4730f001c173351481e62eaaa29d322b083454",
+      "imageUrl": "https://hcti.io/v1/image/28ae1a5df5e31a11a2fbf46c424165eefb86ab5817b9dac1449bb317bc553982"
+    },
+    "cli/skill": {
+      "hash": "ed8d21c8a8d13720b6f84a4e7b189c1f63975dc9221931c706c875ab1059747b",
+      "imageUrl": "https://hcti.io/v1/image/7b7f33368185a77a9336901c6ab5d316aab7c2f62425cdcc932279b1eb43e4a3"
+    },
+    "cli/stats": {
+      "hash": "83277575daf99bc67e6999c2b2852ee551736ece4ca6fd283c5b1d516b944d05",
+      "imageUrl": "https://hcti.io/v1/image/31adf9ef94ab3ed09759b875a127e8c068bbe36440a72330601f78fba33b795a"
+    },
+    "cli/status": {
+      "hash": "01de557d91460b3199968763b6a79b0d007cff195519bdbb2cffaa5f93c317a5",
+      "imageUrl": "https://hcti.io/v1/image/8eef45d21140b8b43463ccdea5cc207d3b6f9c9cdd0ce11e08e097b91ea50ac2"
+    },
+    "cli/webhooks": {
+      "hash": "0bf929db290af22355f8ec154f0c79ce4d6006f5a1655b1749e06360aafeb7d5",
+      "imageUrl": "https://hcti.io/v1/image/956ea033c0b26f67cd64a472cbac199c55c203058d163be8857874c94907b78a"
+    },
+    "configuration/managed-providers": {
+      "hash": "8bc6e9e4544843141c0ca30facc21e0d03b02bee4039d8eba3547a65a6ef243a",
+      "imageUrl": "https://hcti.io/v1/image/23f555b6481e58cbc750cb236b543c0aa2bf2ab0d7f82897899d6d5eebfc3fa8"
+    },
+    "configuration/mcp-servers": {
+      "hash": "1ec08af45f8e99907c444694a7f6eb41d210caa29e9053ce3d97440b07b867ca",
+      "imageUrl": "https://hcti.io/v1/image/4d508b7aabd91f9682a72c4e4716acae6b73b05b375520aee75d7c74266837f9"
+    },
+    "configuration/models": {
+      "hash": "73efd49a5125e939f7af8c7279b6da47453e9b390429570376b65692e404f03f",
+      "imageUrl": "https://hcti.io/v1/image/e83e271086f82f34931a5c72aa8dc34dcdfd0b5a4b3c68f6bf15ff21f63e300f"
+    },
+    "configuration/reminders": {
+      "hash": "9b6a32765dfbca59aa69e222052b47df53456f3e6b34f70e609e5e58ed37b766",
+      "imageUrl": "https://hcti.io/v1/image/f1bfe58ac688b13aa3f1bdb138376147ce8516e4a5b7c8dc43261a39a1279fcc"
+    },
+    "configuration/self-hosted-providers": {
+      "hash": "d000f762312064bda5d6bdd325927fd72dbc1a8effafd924b35820e934be9e85",
+      "imageUrl": "https://hcti.io/v1/image/774a7bde7778cf856a40063789b61ac9dbdbb6823836178fd4fd1b8c14b98a74"
+    },
+    "configuration/webhooks": {
+      "hash": "e7f19d64a16b010db941fccc19072c53276bf58ce4e5690023ab17ac2a27f002",
+      "imageUrl": "https://hcti.io/v1/image/dff21fcfb51661011835a82794ac5406f29a32b78107b5b20950a2fcbdb7176e"
+    },
+    "deployment/docker": {
+      "hash": "444770d2a48f2de6ffa53ce8f6ffeff61d30f08a24fe9ee0aebe3a51ac014a18",
+      "imageUrl": "https://hcti.io/v1/image/292fbcccd9914a9c91a0738a6761c5e415c793b6e3d97a3b282f6ba340486bb7"
+    },
+    "deployment/exposure-modes": {
+      "hash": "d18cf6800d78805419d7324432070556d829d05997a231f786d93193f5e970ad",
+      "imageUrl": "https://hcti.io/v1/image/7ddfb5e506a8c2c157d85ec9a438cc8ceda6a6eda0fe876428895f70f55df6ce"
+    },
+    "deployment/systemd": {
+      "hash": "8d2c632b152b487fe516506b4120ae564770130dae5cbe524830ee01f86006cd",
+      "imageUrl": "https://hcti.io/v1/image/13b4ec3d7df003437889f261fc5c953943e699cf0e36007644cec790976a3fa3"
+    },
+    "getting-started/first-conversation": {
+      "hash": "d00ba61d24038bcdbd296fbb1e805cdbe6e0867ed53413c5eed16d5651dd133d",
+      "imageUrl": "https://hcti.io/v1/image/36ae35d2244e7152a04c60b345db78e1b46cce73ab7df568682e15f7eafa2541"
+    },
+    "getting-started/installation": {
+      "hash": "60b18132c1c5c5887925f3ae79bf98bb192172603a897dbafc4fb275666d087c",
+      "imageUrl": "https://hcti.io/v1/image/3f7f616c979f2bb7900349f955d4c73808f46353b476b168df90116fefbb49b7"
+    },
+    "getting-started/quickstart": {
+      "hash": "6fbb9fa2bf93468a99a96d3d19e3ee9edb7ee8596ac0910a4d5df2fb560ae545",
+      "imageUrl": "https://hcti.io/v1/image/c77a77d98a8a08a8441178d17d87e1bf7681256e688085be3dc0c5ff0a011c9a"
+    },
+    "guides/connecting-slack": {
+      "hash": "d65a575b674ddc0e33cc3ee7751dc8513560767b892fa4f7f9c93d86527c9bfd",
+      "imageUrl": "https://hcti.io/v1/image/97f544cc60ab50f009b4a1fd5e3025f0d33fd8ada1f37b07aad91e33f410b3a6"
+    },
+    "guides/mcp-tool-permissions": {
+      "hash": "59243ee2aca8a19990b5affba07385e9c5b40a3569c093f0d2698ba9da2d2213",
+      "imageUrl": "https://hcti.io/v1/image/62a83ddbdd31be8d88ac91362ffb5445b6c4f74eb24d79c49726c4855647fbe8"
+    },
+    "guides/pairing-remote-devices": {
+      "hash": "ecf147bbd3d8a8b83f22fe44a6d46bfc4e4ca2c2f6c99f19812538758db11f2d",
+      "imageUrl": "https://hcti.io/v1/image/90eefa94ef4314e22f56487eec161f6d9b23dff2f713ce69ca9704cfa2e6be77"
+    },
+    "observability/health-checks": {
+      "hash": "a4b802724eb200a33d6b8f0e0c9c9e753199ed788eec52e88fe26840ead58c19",
+      "imageUrl": "https://hcti.io/v1/image/89b3d34c240950c40c334506997f71a0eb49abf38ee7e5ec019214897dfc0eb6"
+    },
+    "observability/opentelemetry": {
+      "hash": "53bbac401760103b59bcdd54f840f78e65a99e333d016188adf2875b8dc4d324",
+      "imageUrl": "https://hcti.io/v1/image/9a345b23410794af258b0bc339ba61c14325e10befc51920443038061c4e4207"
+    },
+    "observability/operational-alerts": {
+      "hash": "560c9b28cef39854d15a020e43139983b539accc9d354a46558c0d26d5cbbe77",
+      "imageUrl": "https://hcti.io/v1/image/7ac1d518d39f79b79737a56cf234f3c8dfd0353adddc003d312a2ab359435f36"
+    },
+    "security/hardening": {
+      "hash": "ba7dbb85e99a67d61c150b0ce53e055a744110a16f4b1ab248466ccb1438e307",
+      "imageUrl": "https://hcti.io/v1/image/3a0b72010c36e50822e19cbbf5cc71473d5c787b7cb3c21f9a27ab79839a27fd"
+    },
+    "security/secrets": {
+      "hash": "bada2f1ba7392cc55faa11f2a791df89b1f8b84652ae7b0836a6052fe3acd9c4",
+      "imageUrl": "https://hcti.io/v1/image/b56287141b1f0f6c07ffba51295f7f21378aee3435570263dbce562862027761"
+    },
+    "security/security-model": {
+      "hash": "3211904bd7cfed60adcf3db91688817411ff6b994968002b60a3ba42f788ebb3",
+      "imageUrl": "https://hcti.io/v1/image/ffa7c892b286240ff7e4c063d9f050dfd4b90f264b91b9025872608b9fb0e3b4"
+    },
+    "skills/external-skills": {
+      "hash": "3fb2160e0b521e7db51605403f45fd311e9add3be34e0b0b3c74e72f82477f6f",
+      "imageUrl": "https://hcti.io/v1/image/fb19a4e762d2a079a54949fa369a74de932b3e0c4e9769e2436f8ab1338a07b7"
+    },
+    "skills/overview": {
+      "hash": "c4dd99f76b0b06a5b055ce25a48555d4d725e0e0366cdc53fccb740ef23127dc",
+      "imageUrl": "https://hcti.io/v1/image/452e3976a73a18eb3908905840839b4571d04026446e612eb12bc0725cb9f567"
+    },
+    "skills/skill-feeds": {
+      "hash": "024b19a94181cab9416a07b2354ae56f3f524cd17e4c6cf975fb7d260d2785d4",
+      "imageUrl": "https://hcti.io/v1/image/c970328302630c63745ae3527584ea7145a2450d6305dad2eac6dd53f9e0f704"
+    },
+    "skills/skill-server": {
+      "hash": "13d89c9f77cf6820f7e9723f0a1724558f9998349c2f3f44df23a1702f39aede",
+      "imageUrl": "https://hcti.io/v1/image/a70897afbe3e94297ca1b473ce9ae09db69ed6454338e9722823030203882b81"
+    },
+    "__homepage__": {
+      "hash": "832aa2ff01870a7200516422a9855629d4c00d98a9bf6cde5ec3174580750318",
+      "imageUrl": "https://hcti.io/v1/image/019dfa19-dbdf-7ad0-b8c4-ec9f46ea7abf"
+    }
+  }
+}
